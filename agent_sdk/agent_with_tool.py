@@ -1,3 +1,4 @@
+
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -21,4 +22,3 @@ response = client.chat.completions.create(
     },
 )
 
-print(response.choices[0].message.content)
